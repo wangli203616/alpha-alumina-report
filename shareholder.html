@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>精瓷（成都）股东背景深度调研报告 · 取证卷宗</title>
+<style>
+/* finesse · register=brand-document · A=cool-porcelain+ochre-seal · B=serif-display/sans-body · C=ledger-rows+org-tree · D=css-reveal+progress · E=forensic-file · SOUL=8 SPECTACLE=3 DENSITY=8 */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #EFF2F0;              /* 冷瓷灰绿纸面 */
+  --surface: #F8FAF8;         /* 卡片面 */
+  --ink: #1D2729;             /* 深灰蓝墨 */
+  --muted: #5D6A68;           /* 次级文字 */
+  --dim: #B7BEBA;             /* 发丝线/三级元素 */
+  --accent: #0E6E5E;          /* 矿物墨绿 — 主色 */
+  --accent-soft: rgba(14,110,94,.10);
+  --accent-ink: #EFF7F3;
+  --warn: #9A6432;            /* 赭石印章色 — 仅用于风险/警示语义 */
+  --warn-soft: rgba(154,100,50,.10);
+  --border: rgba(26,44,40,.11);
+  --shadow: 0 18px 50px rgba(38,58,52,.10);
+  --font-display: "Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+  --font-body: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif;
+  --font-mono: "JetBrains Mono","SF Mono",Consolas,"Roboto Mono",monospace;
+  --nav-h: 56px;
+  --z-nav: 300; --z-sticky: 200;
+  --ease: cubic-bezier(.16,1,.3,1);
+}
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); line-height: 1.72; -webkit-font-smoothing: antialiased; overflow-x: clip; min-height: 100dvh; }
+body::before { content:''; position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: .028;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip { position: fixed; top: 8px; left: 8px; z-index: 999; background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 8px; transform: translateY(-160%); transition: transform .25s var(--ease); }
+.skip:focus { transform: none; }
+
+/* ── 导航 ── */
+.nav { position: sticky; top: 0; z-index: var(--z-nav); height: var(--nav-h); background: rgba(239,242,240,.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+.nav-in { max-width: 1080px; margin: 0 auto; height: 100%; padding: 0 22px; display: flex; align-items: center; gap: 18px; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.mark { width: 32px; height: 32px; border-radius: 9px; background: var(--ink); color: var(--bg); font-family: var(--font-mono); font-size: 11px; font-weight: 600; display: grid; place-items: center; flex: none; letter-spacing: -.02em; border: 1px solid var(--warn); }
+.brand-t { font-family: var(--font-display); font-weight: 700; font-size: 15px; letter-spacing: .02em; white-space: nowrap; }
+.nav-links { display: none; }
+.nav-more { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.doc-link { font-size: 12.5px; color: var(--muted); text-decoration: none; border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; white-space: nowrap; }
+.doc-link:hover { color: var(--accent); border-color: var(--accent); }
+.nav-toggle { appearance: none; background: transparent; border: 1px solid var(--border); border-radius: 8px; color: var(--ink); font-size: 13px; padding: 8px 12px; cursor: pointer; min-height: 44px; font-family: var(--font-body); }
+.nav-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.progress { position: absolute; left: 0; bottom: -2px; height: 2px; width: 0; background: var(--accent); }
+
+/* ── 封面 ── */
+.cover { position: relative; max-width: 1080px; margin: 0 auto; padding: 74px 22px 44px; display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); gap: 44px; align-items: end; }
+.cover-main { min-width: 0; position: relative; }
+.cover-kicker { font-family: var(--font-mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: 22px; }
+.cover h1 { font-family: var(--font-display); font-size: clamp(38px, 7vw, 76px); line-height: 1.04; letter-spacing: -.02em; font-weight: 900; overflow-wrap: anywhere; min-width: 0; }
+.cover h1 .al { color: var(--accent); }
+.cover-sub { margin-top: 14px; font-size: clamp(16px, 2.4vw, 21px); color: var(--muted); font-weight: 400; }
+.cover-abs { margin-top: 28px; max-width: 620px; font-size: 15px; color: var(--muted); }
+.cover-meta { margin-top: 34px; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); }
+.meta-cell { padding: 14px 16px 0 0; min-width: 0; }
+.meta-cell .k { font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+.meta-cell .v { margin-top: 5px; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.seal { position: absolute; top: -16px; right: 0; width: 84px; height: 84px; display: grid; place-items: center; border: 2px solid var(--warn); color: var(--warn); border-radius: 10px; transform: rotate(7deg); font-family: var(--font-display); font-size: 15px; font-weight: 800; letter-spacing: .12em; line-height: 1.3; text-align: center; background: rgba(154,100,50,.04); opacity: .92; }
+.seal::after { content:''; position: absolute; inset: 5px; border: 1px solid var(--warn); border-radius: 6px; opacity: .7; }
+.cover-side { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; box-shadow: var(--shadow); min-width: 0; }
+.side-tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.side-row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.side-row:last-of-type { border-bottom: 0; }
+.side-row .l { color: var(--muted); flex: none; }
+.side-row .r { text-align: right; font-weight: 600; overflow-wrap: anywhere; }
+.chip { display: inline-block; font-family: var(--font-mono); font-size: 10px; letter-spacing: .06em; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); white-space: nowrap; vertical-align: 1px; }
+.chip.ok { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.chip.warn { border-style: dashed; color: var(--ink); }
+.chip.c { border-color: var(--accent); color: var(--accent); }
+.chip.hi { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip.seal { border-color: var(--warn); color: var(--warn); background: var(--warn-soft); font-weight: 600; }
+
+/* ── 章节骨架 ── */
+main { position: relative; z-index: 5; }
+section { max-width: 1080px; margin: 0 auto; padding: 88px 22px; scroll-margin-top: calc(var(--nav-h) + 14px); }
+.sec-head { margin-bottom: 34px; }
+.sec-kicker { font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.sec-title { font-family: var(--font-display); font-size: clamp(26px, 4.4vw, 42px); font-weight: 800; letter-spacing: -.015em; line-height: 1.12; margin-top: 10px; overflow-wrap: anywhere; min-width: 0; }
+.sec-lead { margin-top: 14px; max-width: 780px; color: var(--muted); font-size: 15px; }
+.rule { border: 0; border-top: 1px solid var(--border); }
+.rule.strong { border-top: 2px solid var(--ink); }
+
+/* ── 布局族1：陈述条 ── */
+.statement { padding: 44px 0; border-bottom: 1px solid var(--border); }
+.statement:first-of-type { border-top: 1px solid var(--border); }
+.statement .s-t { font-family: var(--font-display); font-size: clamp(19px, 3vw, 26px); font-weight: 700; line-height: 1.3; }
+.statement .s-b { margin-top: 12px; color: var(--muted); font-size: 14.5px; max-width: 880px; }
+.statement .s-meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* ── 布局族2：统计带 ── */
+.stat-band { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.stat { background: var(--surface); padding: 22px 18px; min-width: 0; }
+.stat .n { font-family: var(--font-mono); font-size: clamp(21px, 3vw, 28px); font-weight: 700; letter-spacing: -.03em; color: var(--ink); overflow-wrap: anywhere; }
+.stat .n small { font-size: .55em; color: var(--muted); font-weight: 500; }
+.stat .k { margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+.stat .s { margin-top: 4px; font-size: 11px; color: var(--dim); }
+.stat.alert { background: var(--warn-soft); }
+.stat.alert .n { color: var(--warn); }
+
+/* ── 股权树 ── */
+.tree { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 26px; margin-top: 22px; }
+.t-top { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+.t-person { border: 1px solid var(--border); border-radius: 10px; padding: 13px 10px; text-align: center; background: var(--bg); min-width: 0; }
+.t-person b { display: block; font-size: 14px; letter-spacing: .02em; overflow-wrap: anywhere; }
+.t-person span { display: block; margin-top: 4px; font-size: 11px; color: var(--muted); }
+.t-person .pct { font-family: var(--font-mono); color: var(--accent); font-weight: 700; }
+.t-join { position: relative; height: 26px; }
+.t-join::before { content:''; position: absolute; left: 16.66%; right: 16.66%; top: 0; height: 2px; background: var(--accent); }
+.t-join i { position: absolute; top: 0; left: 16.66%; width: 2px; height: 15px; background: var(--accent); }
+.t-join i:nth-child(2) { left: 50%; }
+.t-join i:nth-child(3) { left: 83.34%; }
+.t-mid { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr); gap: 12px; align-items: stretch; }
+.t-box { border: 1px solid var(--accent); border-radius: 10px; padding: 14px 12px; background: var(--accent-soft); font-size: 13px; font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
+.t-box span { display: block; margin-top: 5px; font-size: 11px; font-weight: 400; color: var(--muted); line-height: 1.55; }
+.t-box.cur { background: var(--accent); color: var(--accent-ink); }
+.t-box.cur span { color: var(--accent-ink); opacity: .82; }
+.t-box.new { background: var(--bg); border-style: dashed; }
+.t-arrow { display: flex; align-items: center; font-family: var(--font-mono); font-size: 11px; color: var(--accent); font-weight: 700; white-space: nowrap; }
+.t-note { margin-top: 14px; font-size: 12px; color: var(--dim); }
+
+/* ── 布局族3：分栏 ── */
+.split { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 26px; align-items: start; }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; min-width: 0; }
+.panel h4 { font-size: 15px; font-weight: 700; margin-bottom: 10px; display: flex; align-items: baseline; gap: 8px; }
+.panel h4 .tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.panel p, .panel li { font-size: 13.5px; color: var(--muted); }
+.panel ul { list-style: none; }
+.panel li { padding: 7px 0 7px 16px; position: relative; }
+.panel li::before { content: ''; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); opacity: .75; }
+
+/* ── 布局族4：人物账页（取证台账） ── */
+.ledger { border-top: 1px solid var(--border); }
+.ledger-row { display: grid; grid-template-columns: 190px minmax(0,1fr) 170px; gap: 22px; padding: 24px 0; border-bottom: 1px solid var(--border); align-items: start; }
+.ledger-row .who { min-width: 0; }
+.ledger-row .who .nm { font-family: var(--font-display); font-size: 18px; font-weight: 800; letter-spacing: .01em; }
+.ledger-row .who .role { margin-top: 3px; font-size: 12px; color: var(--muted); line-height: 1.5; }
+.ledger-row .who .chips { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.ledger-row .ev { min-width: 0; }
+.ev-row { padding: 8px 0; border-bottom: 1px dashed var(--border); font-size: 13px; color: var(--muted); }
+.ev-row:last-child { border-bottom: 0; }
+.ev-row .ev-t { color: var(--ink); font-weight: 600; }
+.ev-row .ev-s { margin-top: 2px; font-size: 12px; color: var(--dim); }
+.ledger-row .verdict { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 14px; min-width: 0; }
+.ledger-row .verdict .v-k { font-family: var(--font-mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+.ledger-row .verdict .v-t { margin-top: 6px; font-size: 13px; font-weight: 700; line-height: 1.5; }
+.ledger-row .verdict .v-t.flag { color: var(--warn); }
+.ledger-row .verdict .v-b { margin-top: 5px; font-size: 12px; color: var(--muted); }
+
+/* ── 表格 ── */
+.tbl { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); -webkit-overflow-scrolling: touch; }
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 640px; }
+th { background: var(--accent-soft); color: var(--ink); text-align: left; font-weight: 700; padding: 12px 14px; white-space: nowrap; font-size: 12px; letter-spacing: .02em; }
+td { padding: 11px 14px; border-top: 1px solid var(--border); color: var(--muted); vertical-align: top; }
+td strong, td b { color: var(--ink); font-weight: 600; }
+td .num { font-family: var(--font-mono); color: var(--ink); white-space: nowrap; }
+tr:nth-child(even) td { background: rgba(255,255,255,.35); }
+.tbl-note { margin-top: 10px; font-size: 12px; color: var(--dim); }
+caption { text-align: left; padding: 12px 14px; font-weight: 600; color: var(--ink); font-size: 13px; border-bottom: 1px solid var(--border); background: var(--surface); }
+
+/* ── 列表/清单 ── */
+.check { list-style: none; }
+.check li { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: 12px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid var(--border); font-size: 13.5px; }
+.check li .d { min-width: 0; }
+.check li .t { font-weight: 600; color: var(--ink); }
+.check li .s { color: var(--muted); font-size: 12.5px; margin-top: 2px; }
+.check li .sev { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; white-space: nowrap; }
+
+/* ── 手风琴（尽调清单） ── */
+details { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); margin-bottom: 12px; overflow: hidden; }
+details summary { list-style: none; cursor: pointer; padding: 17px 20px; font-weight: 700; font-size: 14.5px; display: flex; align-items: center; gap: 10px; min-height: 48px; }
+details summary::-webkit-details-marker { display: none; }
+details summary::after { content: '+'; margin-left: auto; font-family: var(--font-mono); color: var(--accent); font-size: 18px; transition: transform .25s var(--ease); flex: none; }
+details[open] summary::after { transform: rotate(45deg); }
+details .q-body { padding: 4px 20px 20px; }
+details ol { padding-left: 18px; }
+details ol li { font-size: 13.5px; color: var(--muted); margin: 9px 0; }
+.dd { font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; color: var(--warn); text-transform: uppercase; flex: none; }
+
+/* ── 计量尺（判断标尺） ── */
+.gauge { padding: 18px 0; border-bottom: 1px solid var(--border); }
+.gauge:last-of-type { border-bottom: 0; }
+.gauge .g-top { display: flex; justify-content: space-between; gap: 14px; align-items: baseline; flex-wrap: wrap; }
+.gauge .g-t { font-weight: 700; font-size: 14px; }
+.gauge .g-th { font-family: var(--font-mono); font-size: 11.5px; color: var(--accent); text-align: right; }
+.gauge .g-d { margin-top: 6px; font-size: 12.5px; color: var(--muted); max-width: 860px; }
+.gauge .bar { max-width: 620px; margin: 10px 0 0; }
+.bar { height: 7px; border-radius: 99px; background: var(--accent-soft); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+.bar.hard i { background: var(--warn); }
+.bar.hard { background: var(--warn-soft); }
+
+/* ── 引用块 ── */
+.pull { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 26px 26px 22px 58px; margin: 26px 0; }
+.pull::before { content: '“'; position: absolute; left: 20px; top: 13px; font-family: var(--font-display); font-size: 46px; line-height: 1; color: var(--accent); }
+.pull p { font-family: var(--font-display); font-size: clamp(16px, 2.2vw, 19px); line-height: 1.5; font-weight: 600; }
+.pull cite { display: block; margin-top: 10px; font-size: 12px; color: var(--muted); font-style: normal; }
+
+/* ── 阶段标记 ── */
+.tag { display: inline-block; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .06em; padding: 2px 7px; border-radius: 5px; border: 1px solid var(--border); color: var(--muted); margin: 0 4px 4px 0; white-space: nowrap; }
+.tag.fact { border-color: var(--accent); color: var(--accent); }
+.tag.claim { border-style: dashed; color: var(--ink); }
+.tag.unv { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.tag.guess { color: var(--warn); border-color: var(--warn); border-style: dotted; }
+
+/* ── 页脚 ── */
+footer { border-top: 2px solid var(--ink); max-width: 1080px; margin: 0 auto; padding: 48px 22px 72px; position: relative; z-index: 5; }
+.foot-grid { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: 30px; }
+.foot-brand { font-family: var(--font-display); font-size: 20px; font-weight: 800; }
+.foot-note { margin-top: 12px; font-size: 12.5px; color: var(--muted); max-width: 560px; }
+.foot-links { font-size: 12.5px; color: var(--muted); }
+.foot-links a { display: inline-block; margin: 0 12px 8px 0; }
+.foot-bottom { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; font-size: 11.5px; color: var(--dim); }
+
+/* ── 目录抽屉（移动端） ── */
+.toc-drawer { display: none; }
+@media (max-width: 768px) {
+  .nav-in { padding: 0 14px; }
+  .brand-t { font-size: 13px; }
+  .doc-link { display: none; }
+  .toc-drawer { position: fixed; top: var(--nav-h); left: 0; right: 0; z-index: 299; background: var(--bg); border-bottom: 1px solid var(--border); box-shadow: 0 24px 40px rgba(26,44,40,.14); }
+  .toc-drawer.open { display: block; }
+  .toc-drawer a { display: block; padding: 12px 20px; font-size: 13.5px; color: var(--ink); text-decoration: none; border-top: 1px solid var(--border); }
+  .toc-drawer a:first-child { border-top: 0; }
+  .cover { grid-template-columns: minmax(0,1fr); gap: 26px; padding-top: 48px; }
+  .cover-meta { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 18px; }
+  .cover h1 { font-size: clamp(32px, 9vw, 48px); line-height: 1.08; }
+  .seal { width: 64px; height: 64px; font-size: 12px; top: -6px; right: 4px; }
+  .stat-band { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .split { grid-template-columns: minmax(0,1fr); }
+  .ledger-row { grid-template-columns: minmax(0,1fr); gap: 12px; }
+  .t-top { grid-template-columns: minmax(0,1fr); }
+  .t-join::before { left: 50%; right: auto; width: 2px; height: 100%; }
+  .t-join i { left: 50% !important; top: 14px; height: 12px; }
+  .t-mid { grid-template-columns: minmax(0,1fr); }
+  .t-arrow { justify-content: center; padding: 4px 0; }
+  .foot-grid { grid-template-columns: minmax(0,1fr); }
+  section { padding: 64px 18px; }
+  .check li { grid-template-columns: minmax(0,1fr) auto; }
+  .check li .d { grid-column: 1 / -1; grid-row: 1; }
+  .check li .sev { grid-column: 1 / -1; grid-row: 2; justify-self: start; }
+}
+
+/* ── 动效（CSS 轻量，全部有静止终态） ── */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ── 打印优化 ── */
+@page { size: A4; margin: 12mm 11mm 14mm; }
+@media print {
+  html, body { background: #FCFDFC !important; overflow: visible !important; }
+  body::before { display: none !important; }
+  .nav, .toc-drawer, .skip, .doc-link { display: none !important; }
+  section { padding: 9mm 0 7mm; max-width: none; }
+  .cover { padding: 3mm 0 5mm; grid-template-columns: minmax(0,1.45fr) minmax(0,1fr); gap: 10mm; }
+  .cover h1 { font-size: 28pt; line-height: 1.08; }
+  .cover-meta { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  .stat-band { grid-template-columns: repeat(4, minmax(0,1fr)); }
+  .sec-title { font-size: 18pt; }
+  .sec-head, .sec-title { break-after: avoid; }
+  .statement, .panel, .tbl, .pull, .gauge, details, .tree, .ledger-row, .stat-band, .split { break-inside: avoid; }
+  .tbl { overflow: visible !important; border-radius: 6px; }
+  table { min-width: 0 !important; width: 100%; font-size: 8.4pt; }
+  th, td { padding: 5px 7px; }
+  details > .q-body { display: block !important; }
+  details summary::after { content: ''; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  a { color: inherit; text-decoration: none; }
+  footer { padding: 6mm 0; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<nav class="nav" aria-label="文档导航">
+  <div class="nav-in">
+    <div class="brand"><span class="mark">取证</span><span class="brand-t">股东取证卷宗 · 精瓷（成都）</span></div>
+    <div class="nav-more">
+      <a class="doc-link" href="index.html">← 主报告</a>
+      <button class="nav-toggle" id="tocBtn" aria-expanded="false" aria-controls="tocDrawer">目录</button>
+    </div>
+    <div class="progress" id="progress" role="presentation"></div>
+  </div>
+</nav>
+<div class="toc-drawer" id="tocDrawer">
+  <a href="#s0">0 · 一页摘要</a>
+  <a href="#s1">1 · 股权穿透</a>
+  <a href="#s2">2 · 核心人物核查</a>
+  <a href="#s3">3 · 治理与关联交易风险</a>
+  <a href="#s4">4 · 彭州项目与政府关系</a>
+  <a href="#s5">5 · 未能查实事项</a>
+  <a href="#s6">6 · 来源与置信度</a>
+  <a href="#s7">7 · 尽调访谈提问清单</a>
+  <a href="#s8">8 · 投资判断与判断标尺</a>
+</div>
+
+<main id="main">
+<!-- COVER -->
+<header class="cover">
+  <div class="cover-main">
+    <div class="cover-kicker">股权投资 · 股东背景专项 · 内部资料</div>
+    <h1>精瓷（成都）<span class="al">股东背景</span></h1>
+    <p class="cover-sub">股权穿透 · 人物核查 · 治理风险 · 尽调提问清单</p>
+    <p class="cover-abs">对精瓷（成都）新材料科技有限公司股东背景做专项深度调研：全链条股权穿透至自然人、六位核心人物逐人核查、减资与实缴异常分析、关联公司风险外溢评估。蚁纳科技不在本次调研范围。全部结论基于公开信息，事实、企业自述与推测逐条标注。</p>
+    <div class="seal" aria-hidden="true">取证<br/>卷宗</div>
+    <div class="cover-meta">
+      <div class="meta-cell"><div class="k">Report No.</div><div class="v">SH-2026-0901-JC</div></div>
+      <div class="meta-cell"><div class="k">Date</div><div class="v">2026-09-01</div></div>
+      <div class="meta-cell"><div class="k">Version</div><div class="v">V1.0</div></div>
+      <div class="meta-cell"><div class="k">Class</div><div class="v"><span class="tag unv">内部资料</span></div></div>
+    </div>
+  </div>
+  <aside class="cover-side" aria-label="报告关键信息">
+    <div class="side-tag">Key Facts</div>
+    <div class="side-row"><span class="l">调研方法</span><span class="r">deep-research 并行子代理<br/>股权穿透组 + 人物核查组</span></div>
+    <div class="side-row"><span class="l">股权链条</span><span class="r">陈东升 76% → 弘程 100%<br/>→ 精瓷成都 100% → 精瓷郑州</span></div>
+    <div class="side-row"><span class="l">国资 / 机构</span><span class="r"><span class="chip ok">无</span> 纯自然人控制</span></div>
+    <div class="side-row"><span class="l">弘程减资</span><span class="r"><span class="chip seal">5000 万 → 300 万</span><br/>2026-06-04</span></div>
+    <div class="side-row"><span class="l">实缴口径</span><span class="r">215 万 vs 300 万<br/>平台冲突 · 待调档</span></div>
+    <div class="side-row"><span class="l">结论状态</span><span class="r"><span class="chip warn">可解释 · 有明显瑕疵</span></span></div>
+    <div class="side-row"><span class="l">核心疑点</span><span class="r"><span class="chip c">王可澄身份</span> <span class="chip c">参保 3-4 人</span></span></div>
+  </aside>
+</header>
+
+<!-- S0 摘要 -->
+<section id="s0">
+  <div class="sec-head reveal">
+    <div class="sec-kicker">Executive Summary</div>
+    <h2 class="sec-title">一页摘要：链条干净，信号不干净</h2>
+    <p class="sec-lead">股权链条短、法律结构简单，但治理与透明度风险突出。以下四条是本卷宗的核心结论。</p>
+  </div>
+  <div class="stat-band reveal">
+    <div class="stat alert"><div class="n">94%<small> 降幅</small></div><div class="k">弘程注册资本减资幅度</div><div class="s">5000 万 → 300 万（2026-06-04）</div></div>
+    <div class="stat"><div class="n">7 个月</div><div class="k">精瓷成都主体成立时长</div><div class="s">2026-01-22 成立 · 1000 万认缴</div></div>
+    <div class="stat"><div class="n">3–4 人</div><div class="k">精瓷成都公开参保人数</div><div class="s">vs 宣传"50 余技术人员"</div></div>
+    <div class="stat"><div class="n">0</div><div class="k">国资 / 机构 / 员工持股</div><div class="s">全链条纯自然人民企</div></div>
+  </div>
+  <div class="statement reveal">
+    <p class="s-t">股权结论：纯自然人、纯民企控制链，无国资、无机构、无员工持股平台。</p>
+    <p class="s-b">陈东升通过 76% 持股河南弘程 → 弘程 100% 持股精瓷成都 → 精瓷成都 100% 持股精瓷郑州，全链条单一自然人穿透控制。彭州项目与政府关系仅为土地/入园协议层面，未见国资入股。</p>
+    <div class="s-meta"><span class="tag fact">事实</span><span class="tag">多平台交叉验证</span></div>
+  </div>
+  <div class="statement reveal">
+    <p class="s-t">最重要的异常：弘程减资 94% 与实缴口径冲突（事实）；王可澄身份平台分档（重大疑点）。</p>
+    <p class="s-b">减资发生在精瓷成都成立约 5 个月后、彭州项目对外宣传扩产期间，与扩张叙事方向相反。王可澄（精瓷成都董事）在爱企查与天眼查之间存在人物档案分裂：若为投行背景王可澄，其关联风险 569 条、曾任董事的西安金源电气为最高法公示失信公司。这是本次调研发现的单一最大风险点。</p>
+    <div class="s-meta"><span class="tag fact">事实</span><span class="tag guess">疑点待确认</span><span class="tag unv">需调档</span></div>
+  </div>
+  <div class="statement reveal">
+    <p class="s-t">总体判断：未发现"一票否决"硬伤，但每一项异常都指向同一类问题：资金真实性与主体真实性验证缺口。</p>
+    <p class="s-b">陈东升无公开失信/限高/犯罪记录；但减资 94%、实缴不明、董事身份疑云、职业法人画像、关联公司负面历史、参保与宣传规模不符，这些信号单独看均可解释，合在一起意味着目前无法确认"谁在真正出钱、谁在真正干活"。股东背景维度结论定性：可解释但有明显瑕疵，需按第 8 章标尺强制尽调。</p>
+    <div class="s-meta"><span class="tag">投资判断</span><span class="tag claim">需访谈验证</span></div>
+  </div>
+</section>
+
+<!-- S1 股权穿透 -->
+<section id="s1">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">1 · 股权穿透：单一自然人控制链</h2>
+    <p class="sec-lead">三层主体、三个自然人在弘程层面，向下一路 100% 控股。无外部制衡设计。</p>
+  </div>
+  <div class="tree reveal" aria-label="股权结构树">
+    <div class="t-top">
+      <div class="t-person"><b>陈东升</b><span class="pct">76%</span><span>实际控制人 · 精瓷成都法代</span></div>
+      <div class="t-person"><b>丁红瑞</b><span class="pct">20%</span><span>弘程法代 · 董事长兼总经理</span></div>
+      <div class="t-person"><b>张孔耀</b><span class="pct">4%</span><span>自然人股东</span></div>
+    </div>
+    <div class="t-join"><i></i><i></i><i></i></div>
+    <div class="t-mid">
+      <div class="t-box">河南弘程新材料科技有限公司<span>2019-12-13 · 郑州航空港 · 注册资本 300 万（2026-06 减资后） · 监事：胡邦庆</span></div>
+      <div class="t-arrow">100% →</div>
+      <div class="t-box cur">精瓷（成都）新材料科技有限公司<span>2026-01-22 · 1000 万认缴 · 法代陈东升 · 董事王可澄/王体健 · 监事王松</span></div>
+      <div class="t-arrow">100% →</div>
+      <div class="t-box new">精瓷（郑州）新材料科技有限公司<span>2026-08-13 · 200 万 · 法代王松 · 监事袁雪丽 · 郑州云投小镇孵化器</span></div>
+    </div>
+    <p class="t-note">注：精瓷郑州成立不足一个月（截至调研日），功能定位（生产/销售/研发/壳）不明，为本次尽调新增关注点。</p>
+  </div>
+
+  <div class="tbl reveal" style="margin-top:26px">
+    <table>
+      <caption>关键企业信息对照</caption>
+      <thead><tr><th>项目</th><th>河南弘程新材料</th><th>精瓷（成都）新材料</th><th>精瓷（郑州）新材料</th></tr></thead>
+      <tbody>
+        <tr><td>成立时间</td><td><strong>2019-12-13</strong></td><td><strong>2026-01-22</strong></td><td><strong>2026-08-13</strong></td></tr>
+        <tr><td>注册地</td><td>郑州航空港经济综合实验区</td><td>成都（对应彭州项目）</td><td>郑州云投小镇孵化器</td></tr>
+        <tr><td>注册资本</td><td><span class="num">5000 万 → 300 万</span><br/>（2026-06-04 减资）</td><td><span class="num">1000 万</span>（认缴，实缴未披露）</td><td><span class="num">200 万</span></td></tr>
+        <tr><td>实缴</td><td><span class="num">215 万 ~ 300 万</span><br/>平台口径冲突，待调档</td><td>未披露</td><td>未披露</td></tr>
+        <tr><td>法定代表人</td><td>丁红瑞（董事长兼总经理）</td><td>陈东升</td><td>王松</td></tr>
+        <tr><td>董监高</td><td>监事：胡邦庆</td><td>董事：王可澄、王体健；监事：王松</td><td>监事：袁雪丽</td></tr>
+        <tr><td>企业规模标签</td><td>小微企业</td><td>成立 7 个月</td><td>成立不足 1 个月</td></tr>
+        <tr><td>公开参保人数</td><td>未披露（口径不一）</td><td><strong>3–4 人（平台口径）</strong></td><td>未披露</td></tr>
+      </tbody>
+    </table>
+    <p class="tbl-note">数据冲突提示：此前尽调文件与部分宣传材料引用"弘程注册资本 5000 万"，该数据为减资前口径，已失效；本项目所有引用必须更新为"300 万（2026-06 减资后）"。</p>
+  </div>
+
+  <div class="split reveal" style="margin-top:26px">
+    <div class="panel">
+      <h4><span class="tag">减资事件解读</span> 核心发现之一</h4>
+      <ul>
+        <li>事实：弘程 2026-06-04 完成减资，5000 万 → 300 万，降幅 94%。</li>
+        <li>时间线异常：精瓷成都成立（2026-01）→ 彭州项目推进 → 弘程减资（2026-06）→ 精瓷郑州成立（2026-08）。一边对外讲"扩产+新项目"，一边母体大幅减资。</li>
+        <li>可能解释（推测，需访谈排除）：认缴制下降低名义责任与注册成本；资产/业务外移至成都与郑州，弘程变为持股壳；与债权人、税务或监管要求有关。</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4><span class="tag">强制追问</span> 减资闭环</h4>
+      <ul>
+        <li>减资决议与股东会记录；是否依法通知债权人并公告；</li>
+        <li>减资款去向：是否向股东分配或回购？</li>
+        <li>弘程与精瓷成都之间的资金往来账；</li>
+        <li>实缴到底是多少（215 万还是 300 万）：银行进账凭证与验资报告。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- S2 人物核查 -->
+<section id="s2">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">2 · 核心人物核查：六人台账</h2>
+    <p class="sec-lead">六位核心人物逐人核查。结论分层：学术背景部分证实、王可澄身份存疑、经营团队呈现代持/挂名画像。标记说明：<span class="tag fact">已证实</span><span class="tag claim">企业自述</span><span class="tag guess">推测</span><span class="tag unv">待核实</span></p>
+  </div>
+
+  <div class="ledger reveal">
+    <div class="ledger-row">
+      <div class="who"><div class="nm">陈东升</div><div class="role">实际控制人 · 精瓷成都法代</div><div class="chips"><span class="chip ok">历史头衔部分证实</span><span class="chip warn">多称号查无</span></div></div>
+      <div class="ev">
+        <div class="ev-row"><div class="ev-t">河南大学黄河学者（2008-2016）：校方一手新闻证实</div><div class="ev-s">河南大学药学院官网 yxy.henu.edu.cn/info/1050/2876.htm · 高置信</div></div>
+        <div class="ev-row"><div class="ev-t">利物浦博士、帝国理工博后：周口师院与河南机电职院简历页载有</div><div class="ev-s">校方页面转载 · 未见学位原件 · 中高置信</div></div>
+        <div class="ev-row"><div class="ev-t">"镍钴铂联盟专家""博导"：公开检索查无；GSK/帝国理工任职无法独立核实</div><div class="ev-s">负面信号 · 待访谈</div></div>
+        <div class="ev-row"><div class="ev-t">领域断层：肿瘤生化（2008-2016）→ 陶瓷粉体（2019 弘程成立），中间无公开职业轨迹</div><div class="ev-s">转型逻辑需访谈验证</div></div>
+      </div>
+      <div class="verdict"><div class="v-k">Verdict</div><div class="v-t">学术底色真实，均为 10-20 年前历史头衔</div><div class="v-b">无公开证据显示主导过陶瓷级 α-氧化铝产业化；访谈重点是工艺路线决策链。</div></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="who"><div class="nm">王可澄</div><div class="role">精瓷成都董事</div><div class="chips"><span class="chip seal">最大疑点</span></div></div>
+      <div class="ev">
+        <div class="ev-row"><div class="ev-t">平台分裂：爱企查将"精瓷董事王可澄"与"投行王可澄（1963 年生）"分成两个档案；天眼查把东日盛并入投行档案，但精瓷成都单列</div><div class="ev-s">两家平台自身判断不一 · 需身份证同一性确认</div></div>
+        <div class="ev-row"><div class="ev-t">"与摩根大通/瑞银/KKR/黑石合作"：仅企业自述，公开检索无佐证</div><div class="ev-s">企业自述 · 查无</div></div>
+        <div class="ev-row"><div class="ev-t">若为投行王可澄：关联风险 569 条；曾任董事的西安金源电气为最高法公示失信公司</div><div class="ev-s">假设情景 · 待确认</div></div>
+      </div>
+      <div class="verdict"><div class="v-k">Verdict</div><div class="v-t flag">身份同一性未决，为单一最大风险点</div><div class="v-b">强制动作：身份证原件比对工商内档；查询证券业协会与监管处罚记录。</div></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="who"><div class="nm">丁红瑞</div><div class="role">弘程法代 · 董事长兼总经理 · 20% 股东</div><div class="chips"><span class="chip ok">工商身份证实</span><span class="chip warn">个人背景查无</span></div></div>
+      <div class="ev">
+        <div class="ev-row"><div class="ev-t">关联 9 家河南公司，多家共用同一联系电话</div><div class="ev-s">平台收录 · 事实</div></div>
+        <div class="ev-row"><div class="ev-t">个人教育/职业背景：公开渠道完全查无</div><div class="ev-s">待访谈</div></div>
+      </div>
+      <div class="verdict"><div class="v-k">Verdict</div><div class="v-t">疑似代持/职业法人画像（推测）</div><div class="v-b">若为代持，实际出资与控制安排需穿透；若为职业法人，治理空心化。</div></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="who"><div class="nm">王松</div><div class="role">弘程副总 · 精瓷成都监事 · 精瓷郑州法代</div><div class="chips"><span class="chip ok">三源证实</span><span class="chip warn">平台分档</span></div></div>
+      <div class="ev">
+        <div class="ev-row"><div class="ev-t">三个职务均有工商/注册信息佐证</div><div class="ev-s">高置信</div></div>
+        <div class="ev-row"><div class="ev-t">爱企查/天眼查分档，高度疑似同一人</div><div class="ev-s">需身份证确认</div></div>
+        <div class="ev-row"><div class="ev-t">新设郑州主体由其做法代：可能由王松实际运营</div><div class="ev-s">需访谈分工与代持关系</div></div>
+      </div>
+      <div class="verdict"><div class="v-k">Verdict</div><div class="v-t">链条关键角色</div><div class="v-b">工商无持股记录，需确认是否代持及实际分工。</div></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="who"><div class="nm">武鼎铭</div><div class="role">宣传口径"研发总监"</div><div class="chips"><span class="chip c">校方口径不符</span></div></div>
+      <div class="ev">
+        <div class="ev-row"><div class="ev-t">河南机电职院校方页面证实为"产"类师资（研发工程师角色，非"研发总监"）</div><div class="ev-s">校方一手 · 宣传口径与校方口径不一致</div></div>
+        <div class="ev-row"><div class="ev-t">背景：普莱柯（兽药）相关经验转陶瓷，跨行业幅度大</div><div class="ev-s">待核实实际职务与入职时间</div></div>
+      </div>
+      <div class="verdict"><div class="v-k">Verdict</div><div class="v-t">头衔口径需澄清</div><div class="v-b">核实其负责的具体环节与研发主导权。</div></div>
+    </div>
+
+    <div class="ledger-row">
+      <div class="who"><div class="nm">王体健</div><div class="role">精瓷成都董事</div><div class="chips"><span class="chip warn">完全查无</span></div></div>
+      <div class="ev">
+        <div class="ev-row"><div class="ev-t">除精瓷成都董事外，所有公开渠道完全查无：无历史公司、无简历、无媒体报道</div><div class="ev-s">负向检索 · 高置信（查无）</div></div>
+      </div>
+      <div class="verdict"><div class="v-k">Verdict</div><div class="v-t">符合挂名董事画像（推测）</div><div class="v-b">需核实：是否知情并同意任职、是否领取报酬、是否参与决策。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 治理风险 -->
+<section id="s3">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">3 · 治理与关联交易风险清单</h2>
+    <p class="sec-lead">八项治理风险 + 陈东升已核实关联公司图谱。风险项按尽调优先级排列。</p>
+  </div>
+  <div class="tbl reveal">
+    <table>
+      <caption>治理风险清单</caption>
+      <thead><tr><th>#</th><th>风险项</th><th>性质</th><th>说明</th><th>尽调动作</th></tr></thead>
+      <tbody>
+        <tr><td><span class="num">1</span></td><td><strong>一人控制链</strong></td><td><span class="tag fact">事实</span></td><td>陈东升 76%→100%→100%，无外部制衡；董事 3 人中 2 人存在疑点/挂名画像</td><td>索取历次股东会/董事会决议记录</td></tr>
+        <tr><td><span class="num">2</span></td><td><strong>弘程减资 94%</strong></td><td><span class="tag fact">事实</span></td><td>2026-06-04，5000 万→300 万，与扩产叙事矛盾</td><td>减资决议、债权人通知公告、减资款去向</td></tr>
+        <tr><td><span class="num">3</span></td><td><strong>实缴口径冲突</strong></td><td><span class="tag fact">事实</span></td><td>215 万 vs 300 万</td><td>调工商内档 + 银行进账凭证</td></tr>
+        <tr><td><span class="num">4</span></td><td><strong>股权出质</strong></td><td><span class="tag fact">事实</span></td><td>陈东升持股 10% 的上海特欧斯存在股权出质给上海龙象建设集团的记录</td><td>出质金额、原因、是否已解除；是否与个人债务相关</td></tr>
+        <tr><td><span class="num">5</span></td><td><strong>关联公司负面外溢</strong></td><td><span class="tag fact">事实</span></td><td>国玺超纯（历史被执行/冻结）、洛阳鼎力（经营异常）、科菲美晟（营业届期）</td><td>逐一调取执行案件/处罚文书，确认与精瓷主体无资金往来</td></tr>
+        <tr><td><span class="num">6</span></td><td><strong>参保 vs 宣传规模</strong></td><td><span class="tag fact">事实</span>+<span class="tag claim">自述</span></td><td>精瓷成都参保 3-4 人 vs 宣传"50 余技术人员"</td><td>社保缴纳明细、人员名册、劳动合同抽查</td></tr>
+        <tr><td><span class="num">7</span></td><td><strong>新主体无经营验证</strong></td><td><span class="tag fact">事实</span></td><td>精瓷成都 7 个月、精瓷郑州不足 1 个月</td><td>银行流水、订单合同、纳税申报</td></tr>
+        <tr><td><span class="num">8</span></td><td><strong>密集注销潮</strong></td><td><span class="tag fact">事实</span></td><td>无锡东日盛（2026-01，陈 60%+王可澄 40%）、上海蠡泰（2026-02）、焦作宏程（2025-03）相继注销</td><td>注销清算报告、债权债务承接方</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tbl reveal" style="margin-top:22px">
+    <table>
+      <caption>陈东升已核实关联公司（15+ 家，未穷尽）</caption>
+      <thead><tr><th>公司</th><th>与陈东升关系</th><th>状态 / 风险</th></tr></thead>
+      <tbody>
+        <tr><td>上海科菲鑫锐</td><td>持股 66%</td><td>存续</td></tr>
+        <tr><td>上海特欧斯</td><td>持股 10%</td><td>存续；<strong>股权出质给上海龙象建设集团</strong></td></tr>
+        <tr><td>浙江沅玺（原元达升超纯）</td><td>曾任经理后退</td><td>存续；身份关联待核实</td></tr>
+        <tr><td>国玺超纯</td><td>曾持股后退出</td><td><strong>历史被执行 / 冻结</strong></td></tr>
+        <tr><td>洛阳鼎力</td><td>关联</td><td><strong>经营异常</strong></td></tr>
+        <tr><td>科菲美晟</td><td>关联</td><td><strong>营业届期</strong></td></tr>
+        <tr><td>无锡东日盛</td><td>陈 60% + 王可澄 40%</td><td><strong>2026-01 注销</strong></td></tr>
+        <tr><td>上海蠡泰</td><td>关联</td><td><strong>2026-02 注销</strong></td></tr>
+        <tr><td>焦作宏程</td><td>关联</td><td><strong>2025-03 注销</strong></td></tr>
+      </tbody>
+    </table>
+    <p class="tbl-note">注：15+ 家为已逐一核实的数量；陈东升名下第 16 家及以后的关联企业未穷尽，正式尽调应拉取全量对外投资/任职清单。</p>
+  </div>
+</section>
+
+<!-- S4 彭州项目 -->
+<section id="s4">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">4 · 彭州项目与政府关系：无国资</h2>
+    <p class="sec-lead">对外宣传中若存在"政府背书/国资背景"暗示，均不成立。</p>
+  </div>
+  <div class="statement reveal">
+    <p class="s-t">已证实：彭州项目存在土地/入园协议层面的推进；未见彭州政府官方新闻。</p>
+    <p class="s-b">第三方项目审批/招标网站 2026-05-18 有相关信息（dowater.com/shenpi/2026-05-18/11694872.asp）；彭州政府官网/官方媒体无对应新闻。未检索到任何国资入股、政府基金参股、平台公司合资的记录。</p>
+    <div class="s-meta"><span class="tag fact">事实</span><span class="tag unv">政府官方口径待复核</span></div>
+  </div>
+  <div class="split reveal">
+    <div class="panel">
+      <h4><span class="tag">待查</span> 协议与土地</h4>
+      <ul>
+        <li>协议类型：框架协议 vs 正式入园协议；签约主体是否为精瓷成都；</li>
+        <li>土地性质/面积/价款与缴纳状态；</li>
+        <li>项目公司主体、备案/环评/能评进度。</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h4><span class="tag">待查</span> 政府承诺</h4>
+      <ul>
+        <li>政府承诺事项清单：补贴、代建、税收返还，及书面依据；</li>
+        <li>是否有对赌/回购/退出条款；</li>
+        <li>为何彭州政府无官方新闻：当面解释。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- S5 未查实事项 -->
+<section id="s5">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">5 · 未能查实事项（尽调必须补齐）</h2>
+    <p class="sec-lead">以下事项在公开渠道无法闭合，全部转入正式尽调强制项。</p>
+  </div>
+  <ul class="check reveal">
+    <li><span class="num">1</span><div class="d"><div class="t">陈东升全量关联企业清单</div><div class="s">第 16 家及以后未穷尽，需拉取全量对外投资/任职记录</div></div><span class="sev chip warn">待拉取</span></li>
+    <li><span class="num">2</span><div class="d"><div class="t">上海特欧斯股权出质完整登记信息</div><div class="s">出质人、质权人、被担保债权、当前状态</div></div><span class="sev chip warn">待调档</span></li>
+    <li><span class="num">3</span><div class="d"><div class="t">王可澄身份同一性</div><div class="s">精瓷董事 vs 投行王可澄，需身份证件与工商内档比对</div></div><span class="sev chip seal">强制</span></li>
+    <li><span class="num">4</span><div class="d"><div class="t">精瓷成都参保与纳税</div><div class="s">实际参保人数、社保基数、纳税申报记录</div></div><span class="sev chip warn">待调档</span></li>
+    <li><span class="num">5</span><div class="d"><div class="t">弘程减资决议与债权人通知</div><div class="s">决议文件、公告记录、减资款去向</div></div><span class="sev chip warn">待调档</span></li>
+    <li><span class="num">6</span><div class="d"><div class="t">弘程 → 精瓷成都 → 精瓷郑州资金与专利往来</div><div class="s">资金往来、专利转让/许可备案（与主报告 C 类问题衔接）</div></div><span class="sev chip warn">待查</span></li>
+    <li><span class="num">7</span><div class="d"><div class="t">丁红瑞、王松、张孔耀、袁雪丽、胡邦庆身份唯一性</div><div class="s">身份证号唯一性与代持关系</div></div><span class="sev chip warn">待查</span></li>
+    <li><span class="num">8</span><div class="d"><div class="t">精瓷成都与陈东升名下超纯材料方向公司的关联交易</div><div class="s">尤其国玺超纯、特欧斯、洛阳鼎力之间</div></div><span class="sev chip warn">待查</span></li>
+  </ul>
+</section>
+
+<!-- S6 来源 -->
+<section id="s6">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">6 · 来源列表与置信度</h2>
+    <p class="sec-lead">一手来源优先；平台冲突处均已标注，以工商内档为最终裁决。</p>
+  </div>
+  <div class="tbl reveal">
+    <table>
+      <caption>来源清单</caption>
+      <thead><tr><th>来源</th><th>用途</th><th>置信度</th></tr></thead>
+      <tbody>
+        <tr><td>爱企查-精瓷成都<br/><span style="font-size:11px;color:var(--dim)">aiqicha.baidu.com/company_detail_63496406640952</span></td><td>主体信息、董监高</td><td><span class="tag fact">高</span> 平台间交叉验证</td></tr>
+        <tr><td>爱企查-弘程<br/><span style="font-size:11px;color:var(--dim)">aiqicha.baidu.com/company_detail_28902526329092</span></td><td>股东、减资、实缴</td><td><span class="tag fact">高</span>；实缴金额平台冲突需调档</td></tr>
+        <tr><td>爱企查-陈东升人物页</td><td>关联企业图谱</td><td><span class="tag">中高</span> 图谱完整性依赖平台收录</td></tr>
+        <tr><td>爱企查-王可澄人物页</td><td>投行档案</td><td><span class="tag unv">同一性存疑</span></td></tr>
+        <tr><td>河南大学药学院<br/><span style="font-size:11px;color:var(--dim)">yxy.henu.edu.cn/info/1050/2876.htm</span></td><td>陈东升黄河学者 2008</td><td><span class="tag fact">高</span> 校方一手</td></tr>
+        <tr><td>河南机电职院师资页<br/><span style="font-size:11px;color:var(--dim)">hnjd.edu.cn/clyhj/_t609/szdw/list.htm</span></td><td>陈东升/武鼎铭"产"类师资</td><td><span class="tag fact">高</span> 校方一手；职务口径≠宣传口径</td></tr>
+        <tr><td>精瓷官网（SSL 异常）/ 粉体网店铺</td><td>企业自述（宣传口径）</td><td><span class="tag claim">仅对照</span> 不作事实依据</td></tr>
+        <tr><td>彭州项目第三方网站<br/><span style="font-size:11px;color:var(--dim)">dowater.com 2026-05-18</span></td><td>项目审批/招标线索</td><td><span class="tag">中</span> 需政府官网复核</td></tr>
+        <tr><td>天眼查（交叉验证用）</td><td>王可澄分档、东日盛归属</td><td><span class="tag">中</span> 与爱企查冲突处均标注</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- S7 尽调清单 -->
+<section id="s7">
+  <div class="sec-head reveal">
+    <h2 class="sec-title">7 · 尽调访谈提问清单（29 问）</h2>
+    <p class="sec-lead">分六个模块，可直接用于访谈。B 模块为强制项，不通过则按第 8 章标尺终止推进。</p>
+  </div>
+  <div class="reveal">
+    <details open>
+      <summary><span class="dd">A</span> 股权与实缴（6 问）</summary>
+      <div class="q-body"><ol>
+        <li>弘程 2026-06-04 由 5000 万减资至 300 万的原因？请提供股东会决议、债权人通知与公告记录。</li>
+        <li>减资款是否向股东分配或用于回购？减资前后的资产负债表？</li>
+        <li>实缴金额到底是多少（215 万还是 300 万）？请提供银行进账凭证与验资报告。</li>
+        <li>精瓷成都 1000 万注册资本实缴计划？彭州项目资本金安排？</li>
+        <li>陈东升 76% 股权出资款来源？丁红瑞 20%、张孔耀 4% 是否真实出资？有无代持协议？</li>
+        <li>请提供陈东升全量对外投资/任职清单（不得少于工商收录），并逐一说明与本项目的关联交易。</li>
+      </ol></div>
+    </details>
+    <details>
+      <summary><span class="dd">B</span> 王可澄身份（强制 · 5 问）</summary>
+      <div class="q-body"><ol>
+        <li>请提供王可澄身份证复印件与简历原件（含出生年月），说明爱企查/天眼查为何对同一人分档。</li>
+        <li>是否就是 1963 年生、曾任西南证券/平安证券投行的王可澄？若是，请提供证券从业记录与离职证明。</li>
+        <li>"与摩根大通/瑞银/KKR/黑石合作"的具体项目、年份、角色？请提供可脱敏佐证。</li>
+        <li>王可澄在精瓷成都的具体职责？是否全职？报酬安排？</li>
+        <li>西安金源电气失信记录与王可澄是否有关？若有关，如何隔离？</li>
+      </ol></div>
+    </details>
+    <details>
+      <summary><span class="dd">C</span> 其他董监高（5 问）</summary>
+      <div class="q-body"><ol>
+        <li>丁红瑞在 9 家河南公司任职且共用电话的原因？是否为代持/职业法人？其 20% 股权的实际受益人是谁？</li>
+        <li>王松为何同时任弘程副总、精瓷成都监事、精瓷郑州法代？精瓷郑州的功能定位与人员配置？</li>
+        <li>王体健的完整履历？是否知情并同意担任董事？</li>
+        <li>武鼎铭实际职务是否为"研发总监"？请提供入职合同与校方"研发工程师"口径差异的说明。</li>
+        <li>"50 余技术人员"名单与社保参保人数 3-4 人的差异解释？劳务派遣/外聘/异地参保？</li>
+      </ol></div>
+    </details>
+    <details>
+      <summary><span class="dd">D</span> 关联公司风险（5 问）</summary>
+      <div class="q-body"><ol>
+        <li>上海特欧斯股权出质给上海龙象建设集团的原因、金额、当前状态？</li>
+        <li>国玺超纯历史被执行/冻结案件与陈东升的关系？结案状态？</li>
+        <li>洛阳鼎力经营异常的原因及处理进展？</li>
+        <li>无锡东日盛（陈 60%+王可澄 40%）、上海蠡泰、焦作宏程 2025-2026 年密集注销的原因？债权债务是否清偿完毕？</li>
+        <li>上述关联公司与弘程/精瓷成都之间有无资金往来、担保、代收代付？</li>
+      </ol></div>
+    </details>
+    <details>
+      <summary><span class="dd">E</span> 彭州项目（4 问）</summary>
+      <div class="q-body"><ol>
+        <li>入园协议/土地协议原件？签约主体？土地价款、面积、缴纳状态？</li>
+        <li>政府承诺事项清单（补贴、代建、税收返还）及书面依据？</li>
+        <li>项目资本金与融资方案？是否涉及个人担保或股权质押？</li>
+        <li>为何彭州政府无官方新闻？项目备案/环评/能评进度？</li>
+      </ol></div>
+    </details>
+    <details>
+      <summary><span class="dd">F</span> 风险追问（4 问）</summary>
+      <div class="q-body"><ol>
+        <li>若尽调发现减资、实缴、王可澄身份任一问题无法解释，是否接受投资协议中的对赌/回购/调整条款？</li>
+        <li>实控人个人征信与债务状况是否愿意授权查询？</li>
+        <li>弘程/精瓷成都历史诉讼、仲裁、行政处罚、劳动仲裁全量清单？</li>
+        <li>若股东背景问题导致融资失败，公司经营现金流能支撑多久？</li>
+      </ol></div>
+    </details>
+  </div>
+</section>
+
+<!-- S8 判断标尺 -->
+<section id="s8">
+  <div class="sec-head reveal">
+    <div class="sec-kicker">Verdict Gate</div>
+    <h2 class="sec-title">8 · 总结性投资判断与判断标尺</h2>
+    <p class="sec-lead">股东背景维度：未发现直接一票否决的硬伤，但警示信号密度高。以下六条按优先级排列，全部通过才可进入下一环节。</p>
+  </div>
+  <div class="gauge-list reveal">
+    <div class="gauge">
+      <div class="g-top"><div class="g-t">① 减资与实缴闭环</div><div class="g-th">不通过则直接放弃</div></div>
+      <div class="g-d">减资决议 + 债权人通知 + 实缴凭证三者齐备，且减资款去向无异常（资金未被抽走）。</div>
+      <div class="bar hard"><i style="width:100%"></i></div>
+    </div>
+    <div class="gauge">
+      <div class="g-top"><div class="g-t">② 王可澄身份闭环</div><div class="g-th">不通过则直接放弃</div></div>
+      <div class="g-d">身份证确认同一性；若为投行王可澄，需无未结监管处罚/失信关联，且能解释 569 条关联风险。</div>
+      <div class="bar hard"><i style="width:100%"></i></div>
+    </div>
+    <div class="gauge">
+      <div class="g-top"><div class="g-t">③ 代持穿透</div><div class="g-th">控制权重估</div></div>
+      <div class="g-d">丁红瑞/王松/张孔耀签署无代持声明并接受访谈；实际受益人若为陈东升以外人员，重新评估控制权结构。</div>
+      <div class="bar"><i style="width:80%"></i></div>
+    </div>
+    <div class="gauge">
+      <div class="g-top"><div class="g-t">④ 资金隔离</div><div class="g-th">公司资产独立</div></div>
+      <div class="g-d">关联公司（尤其国玺超纯、特欧斯、洛阳鼎力）与精瓷主体无未披露资金往来、担保、出质；个人出质与公司资产隔离。</div>
+      <div class="bar"><i style="width:80%"></i></div>
+    </div>
+    <div class="gauge">
+      <div class="g-top"><div class="g-t">⑤ 团队真实性</div><div class="g-th">口径差距解释</div></div>
+      <div class="g-d">社保/个税名单与"50 余技术人员"宣传口径差距给出合理解释（外聘/劳务/异地均可），并抽查 3-5 名核心技术人员劳动合同。</div>
+      <div class="bar"><i style="width:70%"></i></div>
+    </div>
+    <div class="gauge">
+      <div class="g-top"><div class="g-t">⑥ 彭州落地证据</div><div class="g-th">原件核验</div></div>
+      <div class="g-d">土地协议 + 付款凭证 + 备案文件原件；政府无官方新闻这一点需当面解释。</div>
+      <div class="bar"><i style="width:70%"></i></div>
+    </div>
+  </div>
+  <div class="pull reveal">
+    <p>在股东背景维度，精瓷（成都）当前处于"可解释但有明显瑕疵"状态：每一项风险都有合理解释空间，但没有一项被公开证据正面回答。建议将第 7 章提问清单作为尽调强制项，完成后再进入技术验证（第三方检测、吨级批次、客户 A/B）阶段；若实控人不配合任一强制项，视为重大治理风险信号。</p>
+    <cite>供投委会引用的最终表述</cite>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand">股东取证卷宗 · 精瓷（成都）</div>
+      <p class="foot-note">本卷宗基于公开信息编制，凡未经验证处均明确标注。工商平台数据存在平台间不一致，以工商内档为最终裁决。正式投资决策前必须完成第 7 章全部强制项尽调。本卷宗不构成投资建议。</p>
+    </div>
+    <div class="foot-links">
+      <a href="index.html">主报告 · 半导体级高纯 α-氧化铝粉体</a><br/>
+      <span style="color:var(--dim);font-size:12px">关联文件：精瓷成都-股东背景深度调研报告-20260901.md</span>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>deep-research · 股权穿透组 + 人物核查组 · 2026-09-01</span>
+    <span>置信度规则：事实 / 企业自述 / 推测 / 待核实 逐条标注</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var FINE = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+
+  var progress = document.getElementById('progress');
+  var ticking = false;
+  function paint() {
+    ticking = false;
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    var p = max > 0 ? (window.scrollY / max) : 0;
+    progress.style.width = (p * 100) + '%';
+  }
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(paint);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  paint();
+
+  var tocBtn = document.getElementById('tocBtn');
+  var toc = document.getElementById('tocDrawer');
+  tocBtn.addEventListener('click', function () {
+    var open = toc.classList.toggle('open');
+    tocBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  toc.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      toc.classList.remove('open');
+      tocBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  if (RM) return;
+  var reveals = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    for (var i = 0; i < reveals.length; i++) reveals[i].classList.add('in');
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    for (var i = 0; i < entries.length; i++) {
+      if (entries[i].isIntersecting) {
+        entries[i].target.classList.add('in');
+        io.unobserve(entries[i].target);
+      }
+    }
+  }, { threshold: 0.08, rootMargin: '0px 0px -4% 0px' });
+  for (var j = 0; j < reveals.length; j++) io.observe(reveals[j]);
+})();
+</script>
+</body>
+</html>
